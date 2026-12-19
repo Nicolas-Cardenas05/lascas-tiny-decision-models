@@ -1,0 +1,6 @@
+﻿arquitectura,configuracion,candidatos_por_lote,lotes,repeticiones_por_lote,ciclos_cpu_media,latencia_cpu_us,potencia_estatica_W,potencia_dinamica_W,potencia_total_fpga_W,confianza_vivado,energia_total_uJ_por_lote,energia_total_nJ_por_candidato,energia_dinamica_uJ_por_lote,energia_dinamica_nJ_por_candidato,energia_estatica_uJ_por_lote,energia_estatica_nJ_por_candidato
+Dense RTL,relay_dense,256,16,3,2103,42.06,0.097,0.119,0.216,Medium,9.085,35.488,5.005,19.551,4.080,15.937
+Prefix Filter,relay_filter3,256,16,3,936.625,18.7325,0.098,0.118,0.216,Medium,4.046,15.806,2.210,8.635,1.836,7.171
+HLS Logic,relay_hls_lut,256,16,3,822,16.44,0.097,0.118,0.216,Medium,3.551,13.871,1.940,7.578,1.595,6.229
+HLS Reused,relay_hls_reuse5,256,16,3,6709,134.18,0.097,0.119,0.216,Medium,28.983,113.214,15.967,62.373,13.015,50.842
+HLS Parallel,relay_hls_dsp,256,16,3,827,16.54,0.097,0.118,0.216,Medium,3.573,13.956,1.952,7.624,1.604,6.267
